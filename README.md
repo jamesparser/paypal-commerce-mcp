@@ -8,6 +8,10 @@ payouts, invoices, checkout. A fund provenance dashboard shows every move.
 
 Built on the official PayPal + AG Grid boilerplate.
 
+**Demo video (2:12):** https://youtu.be/3wDQ34Ia2E8 (also in this repo as `omega-commerce-demo.mp4`)
+
+**Live demo:** https://paypal-commerce-mcp.vercel.app ([fund provenance](https://paypal-commerce-mcp.vercel.app/provenance))
+
 ## What this is
 
 | Piece | What it does |
